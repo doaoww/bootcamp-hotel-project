@@ -8,12 +8,7 @@ create table customers(
                           email text ,
                           created_at timestamp
 )
-insert into customers values(1,'Dilyara',
-                             'Vakhitova',
-                             '06-11-2007',
-                             '070611600975',
-                             '8 700 982 5106',
-                             'dilaravahitova215@gmail.com')
+
 
 create table room_categories
 (
